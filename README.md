@@ -1,5 +1,5 @@
 <div align="display: flex; justify-content: center;">
-  <img width="100%" height="250" src="img/Vinland Saga Night GIF.gif" alt="Demo Aplikasi">
+  <img width="100%" height="300" src="img/Vinland Saga Night GIF.gif" alt="Demo Aplikasi">
 </div>
 
 ####
