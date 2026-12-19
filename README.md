@@ -19,7 +19,3 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
 </div>
-
-<div align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31364hmdml6jkknufgigs4kv5ezi&width=600&time=0&logo=0" alt="Spotify recently played" />
-</div>
