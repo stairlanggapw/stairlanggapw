@@ -1,5 +1,5 @@
 <div align="center" justify-content="center">
-  <h3>Hi there! 👋</h3>
+  <h1>Hi there! 👋</h1>
 </div>
 
 <div align="display: flex; justify-content: center;">
