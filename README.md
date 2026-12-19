@@ -1,3 +1,7 @@
+<div justify-content="center">
+  <h3>Hi there! 👋</h3>
+</div>
+
 <div align="display: flex; justify-content: center;">
   <img width="100%" height="300" src="img/Vinland Saga Night GIF.gif" alt="Demo Aplikasi">
 </div>
