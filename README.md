@@ -1,4 +1,4 @@
-<div justify-content="center">
+<div align-items="center" justify-content="center">
   <h3>Hi there! 👋</h3>
 </div>
 
