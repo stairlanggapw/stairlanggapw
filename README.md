@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **Stefanus Airlangga**, an aspiring Web Developer with an interest in building modern, functional, and user-friendly web applications.
+Hi! I'm **Stefanus Airlangga Putra Widyantoro**, an aspiring Web Developer with an interest in building modern, functional, and user-friendly web applications.
 
 I'm currently learning and exploring web development, focusing on frontend and backend technologies. I enjoy improving my coding skills, exploring new technologies, and turning ideas into practical projects.
 
